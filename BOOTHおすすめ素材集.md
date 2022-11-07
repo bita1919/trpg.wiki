@@ -22,5 +22,6 @@ https://booth.pm/ja/items/3659598
 
 
 # その他
+・動かない！KPからのメッセージアイコン
 https://booth.pm/ja/items/2589993
 
